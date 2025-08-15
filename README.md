@@ -61,7 +61,6 @@ pip install cryptography rich
 
 **Setayesh Soheili**
 GitHub: [sin-soheili](https://github.com/sin-soheili)
-Twitter: [@sin\_soheili](https://twitter.com/sin_soheili)
 
 ---
 
